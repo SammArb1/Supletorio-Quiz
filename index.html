@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen Web 3</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <section>
+        <header>
+            <nav>
+                <h1>Examen Web 3</h1>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <form id="formPerfil">
+
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="nameInput" required minlength="3">
+
+                    <label for="ageInput">Edad:</label>
+                    <input type="number" id="ageInput" required min="1" max="120">
+
+                    <label for="careerSelect">Carrera:</label>
+                    <select id="careerSelect" required>
+                        <option value="sistemas">Sistemas</option>
+                        <option value="industrial">Industrial</option>
+                        <option value="civil">Civil</option>
+                    </select>
+
+                    <button class="btn" type="submit" id="submitBtn">Crear Perfil</button>
+
+                </form>
+            </section>
+
+            <section class="card">
+                <h2 id="profileTitle"></h2>
+
+                <p id="profileText"></p>
+            </section>
+
+            <section class="mensaje">
+                <p id="msg"></p>
+            </section>
+        </main>
+
+        <footer>
+            Entrega: WEB-03 | Grupo: <span id="groupNumber"></span> | Código: <span id="code"></span>
+        </footer>
+
+    </section>
+    <script src="app.js"></script>
+</body>
+</html>
